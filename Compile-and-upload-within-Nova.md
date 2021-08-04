@@ -75,11 +75,11 @@ You should consider the Arduino integration on a project-to-project basis. When 
 
 ## Compiler Errors
 
-https://user-images.githubusercontent.com/3038710/128175447-c706d38d-9905-49e1-8b5c-73433802f21c.png
+<img width="2009" alt="Compile Errors" src="https://user-images.githubusercontent.com/3038710/128175447-c706d38d-9905-49e1-8b5c-73433802f21c.png">
 
-You can see the compiler output in the 'Arduino Build' task in the bottom panel. Also note that the errors are displayed in the sidebar as well as highlighted in the editor.
+You can see the compiler output in the 'Arduino Build' task in the bottom panel. Also note that the errors are displayed in the sidebar as well as highlighted in the editor. 
 
-Clicking on the error in the sidebar will take you to the relevant line in the code.
+Clicking on the error in the sidebar will take you to the relevant line in the code. Note that errors in the sidebar are also grouped by file. 
 
-
+A tad more user friendly than the Arduino editor.
 

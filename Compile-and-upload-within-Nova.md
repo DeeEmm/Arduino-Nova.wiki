@@ -71,6 +71,15 @@ Uploading uses a similar command and again may require additional parameters, de
 arduino-cli upload -p /dev/cu.usbserial-020P1QCF -b esp32:esp32:esp32:FlashMode=qio,UploadSpeed=115200,PartitionScheme=no_ota ESP32/DIY-Flow-Bench/DIY-Flow_Bench -v
 ```
 
-
 You should consider the Arduino integration on a project-to-project basis. When you create the tasks for compiling and uploading they are tied to the project, additionally the port and path to the project are also hard within the terminal command. As such there's no real point in trying to manage this a global script, it's far easier to just set it up for each project.
+
+## Compiler Errors
+
+https://user-images.githubusercontent.com/3038710/128175447-c706d38d-9905-49e1-8b5c-73433802f21c.png
+
+You can see the compiler output in the 'Arduino Build' task in the bottom panel. Also note that the errors are displayed in the sidebar as well as highlighted in the editor.
+
+Clicking on the error in the sidebar will take you to the relevant line in the code.
+
+
 

@@ -57,9 +57,10 @@ The terminal command you need to invoke will differ depending on your port and b
 
 A quick breakdown of the above command...
 
-- -p /your/port/details This is the port. You can get most easily this info from the regular Arduino editor. 
-- -b board:name:fqbn This is the board name, or more specifically the FQBN (Fully Qualified Board Name). 
-- The project path is next
+- **-p /dev/cu.usbserial-020P1QCF** This is the port. You can get most easily this info from the regular Arduino editor. 
+- **-b esp32:esp32:esp32** This is the FQBN (Fully Qualified Board Name). You can get this from the board list command above 
+- **PartitionScheme=no_ota** Additional parameters are here (if required)
+- **ESP32/DIY-Flow-Bench/DIY-Flow_Bench** The project path is next
 - -v this signifies verbose output
 
 ### Uploading

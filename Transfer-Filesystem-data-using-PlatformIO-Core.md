@@ -58,7 +58,8 @@ More in depth information on installation can be found on the [PlatformIO instal
 
 If you use Bash as your default shell, you can do it by editing either ~/.profile or ~/.bash_profile and adding the following line:
 
-export PATH=$PATH:~/.platformio/penv/bin
+```export PATH=$PATH:~/.platformio/penv/bin```
+
 If you use Zsh, you can either edit ~/.zprofile and add the code above, or for supporting both, Bash and Zsh, you can first edit ~/.profile and add the code above, then edit ~/.zprofile and add the following line:
 
 emulate sh -c '. ~/.profile'

@@ -62,7 +62,9 @@ If you use Bash as your default shell, you can do it by editing either ~/.profil
 
 If you use Zsh, you can either edit ~/.zprofile and add the code above, or for supporting both, Bash and Zsh, you can first edit ~/.profile and add the code above, then edit ~/.zprofile and add the following line:
 
-emulate sh -c '. ~/.profile'
+```emulate sh -c '. ~/.profile'```
+
+
 After everything’s done, just restart your session (log out and log back in) and you’re good to go.
 
 More information on installing Shell Commands can be found on the [PIO Installation Page](https://docs.platformio.org/en/latest//core/installation.html#piocore-install-shell-commands)

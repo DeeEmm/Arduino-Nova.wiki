@@ -154,8 +154,10 @@ lib_deps =
 
 As with the Arduino-CLI compile and upload tasks, create a new Run task in the Nova projects settings dialog. I named mine SPIFFS as that's the filesystem I'm using on my ESP32's.
 
-```cd /Users/Mick/Documents/Arduino/DIY-Flow_bench/ 
-pio run -t uploadfs ```
+```
+cd /Users/Mick/Documents/Arduino/DIY-Flow_bench/ 
+pio run -t uploadfs 
+```
 
 I always select 'open a report on run' so that I can see the verbose output from the running task. This helps a lot with debugging.
 

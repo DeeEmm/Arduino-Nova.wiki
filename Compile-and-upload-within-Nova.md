@@ -49,6 +49,8 @@ There's a lot more detailed instructions including how to install 3rd party boar
 
 ### Compiling
 
+![Nova-tasks](https://user-images.githubusercontent.com/3038710/129142040-6943fff2-4ae8-4e03-8202-9a5878927429.jpg)
+
 I have a Nova build task set up for compiling. You can create a build task by clicking on the Project name from within Nova to open the project settings dialog. Next to the section labelled 'Tasks' you will see a '+' button. Hit it to add a new task. I called Mine 'Arduino'
 
 The terminal command you need to invoke will differ depending on your port and board. There may also be additional parameters that you need to pass to the compiler, for instance, with the ESP32 board you need to pass the partition scheme information.
